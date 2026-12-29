@@ -317,7 +317,6 @@ fef09e,specificfromcolor
 23a68a9,targetinsertionsortcompare
 23b99b3,gameend
 23bfe95,antipersonnelguidance
-23d9d40,601
 240f71c,is_hotspot
 24157f4,challenge_complete
 2430fe9,minigun_powerup_last_stand
@@ -1190,7 +1189,6 @@ fef09e,specificfromcolor
 85734aa,show_marker
 8580f5a,vararg
 8586300,clearcooldown
-859fc98,fakeactor_node_get_cover_list
 85ce8a3,n_fall_time
 85f0f1e,botactions
 863d61e,b_result
@@ -1308,7 +1306,6 @@ fef09e,specificfromcolor
 90e0785,train_tunnel
 90e9879,sort_by_value
 910f2cb,_destruct_state
-91328f8,enemyicon
 914fe3d,set_event_override
 9161c2b,player_use_rate
 9170250,player_dialogue_emitter
@@ -1714,7 +1711,6 @@ bf65e12,originfunc
 bf786d8,a_nd_targets
 bf7c949,gettagsafe
 bf82e9a,shot_name
-bf868df,loot_ges_mtx_t9_zombie_fist_bump_mtxitem
 bf8db57,otherplayerindex
 bf9fddb,victim_slide_begin
 bfa3084,turret_cooldown_max
@@ -2483,7 +2479,6 @@ ffe2f24,minigame_on
 1106edda,weapontime
 11089bc3,e_reviver
 11089ed8,equip_ammo
-110b0a9c,zone3
 110b7b70,blueprint01
 110c8c01,updatedebuginfo
 111019d7,gadgetslot
@@ -3199,7 +3194,6 @@ ffe2f24,minigame_on
 15da6609,usernames
 15dcab47,tags
 15ddc86e,v_point
-15de25d4,enabledxp
 15df23ab,randdist
 15df2650,iscamanimlooping
 15dfe17e,animsounds
@@ -3889,7 +3883,6 @@ ffe2f24,minigame_on
 1adabde2,teleport_loc
 1adba75e,update_weapon
 1ae19d0f,camtime
-1ae4424d,5748
 1ae50c1c,parking_lot_baddies
 1ae565f0,projector_room_exit
 1ae70b7f,threat_sight_snd_vol
@@ -5348,7 +5341,6 @@ ffe2f24,minigame_on
 24d166a0,delete_on_death_wait_sound
 24d2db24,isaisquadleader
 24d4358e,event_broadcast_axis_by_tacsight
-24d47d29,state_fallback
 24d6686a,n_old_radius
 24da7f35,playtickingsound
 24dc65d5,disregardheight
@@ -5426,7 +5418,6 @@ ffe2f24,minigame_on
 256a9f5f,scene_shot
 2570d402,b_value
 257282c4,getuimodel
-2572b03f,mp_saw_sierra_cg_00_0136_tr
 25739f85,description
 2574f55f,__a1477
 2576ce9f,get_dvar_int_default
@@ -9614,7 +9605,6 @@ ffe2f24,minigame_on
 419e5d4e,fade_to_black_for_x_sec
 419ee70d,takingburndamage
 419f0c21,cleanup_fancycam
-41a10718,ui_menu_ftue_itemshop
 41a14766,crate
 41a17df1,configurechopperteampost
 41a2c99a,secondaryprogressbarwidth
@@ -12895,7 +12885,6 @@ ffe2f24,minigame_on
 57e2f3cf,s_weapon
 57e36aad,emped_exit
 57e37d43,maxspeed
-57e553fd,wz_character_richtofen_wz
 57e5ed45,player_freeze_in_place
 57e96ffb,wobble
 57eac2ca,get_weapon_count
@@ -15570,7 +15559,6 @@ ffe2f24,minigame_on
 6a0ba3da,script_mindist
 6a0c9c10,n_players_in_igc_field
 6a0d3fd4,numregions
-6a0e1c10,xmodelalias/civilian_syrkistan_male_body_dist.csc
 6a0e4d9a,nextline
 6a1236d1,isigcactive
 6a1522a3,callback_playermigrated
@@ -16131,7 +16119,6 @@ ffe2f24,minigame_on
 6db25941,btapi_humannoncombatlocomotionupdate
 6db55540,status_effects_devgui_add_player_status_effects
 6dba9cd8,weapon_costs
-6dbc9ea5,c_t8_zmb_dlc0_zombie_male_body4_g_lowclean
 6dc16d84,showviewmodel
 6dc6a03c,setdrawname
 6dc70402,setentityweapon
@@ -19280,7 +19267,6 @@ ffe2f24,minigame_on
 82d9901c,growing_hitmarker
 82db22b8,status_effects_devgui_add_player_grenades
 82defe95,wait_for_drop
-82df49dc,pa_cl_vport_zscale_4
 82e009b7,draft_initialize
 82e10c3a,clean_up
 82e1ca26,e_lock
@@ -20995,7 +20981,6 @@ ffe2f24,minigame_on
 8e3de139,disttoside
 8e3de33d,recordzombiezone
 8e4005b6,is_unreachable_area
-8e419360,7505
 8e41b3ba,patrol
 8e41d7ed,unlinkwhenclose
 8e4287af,_customactorcbfunc
@@ -23384,7 +23369,6 @@ ffe2f24,minigame_on
 9e6f97d6,startmission
 9e6ff779,data_2
 9e72bc5d,nowtime
-9e72f67f,paintjob_mp_paragon_t6_09_large_sticker_mtxitem
 9e752212,singlelockap_guidance
 9e760d8e,push_length
 9e7687f8,spin_dir
@@ -27278,7 +27262,6 @@ b8bc109d,timetohit
 b8bc9b5c,arrivalattributescallback
 b8be892e,a_str_vapors
 b8bf4e4f,b_behind
-b8c30605,healing_aura_revive_zm
 b8c57a3c,shownenemyequip
 b8c8c417,spawnbeaconid
 b8cb1a36,debug_start
@@ -28477,7 +28460,6 @@ c0a4b87e,asmistransdecrunning
 c0a6d35e,isplayerads
 c0a72f5c,give_talents
 c0a83418,player_use_loop
-c0aa3e93,inventory_chopper_gunner
 c0ac0df8,n_death_fx
 c0acf3fd,is_defaultroom
 c0af89de,teamscoreperheadshot
@@ -30328,7 +30310,6 @@ cd36017b,get_attachments_intersection
 cd380cb1,veh_to_black_hole_vec
 cd388232,spawnlootitem
 cd3c1700,manhole_target
-cd3d6a27,addrbuff
 cd3f6769,losing
 cd40bdcf,fx_flesh_hit_neck_fatal
 cd413abe,othermodel
@@ -32943,7 +32924,6 @@ df07f96c,_laststand
 df09ef00,coveridleterminate
 df0c0837,archetypezombiedogblackboardinit
 df0d7a85,hide_widgets
-df115fb1,j_sticks_front1_end_le1
 df118123,b_balcony_death
 df146c8e,getvehoccupants
 df1533c0,a_e_zombie_doors
@@ -33875,7 +33855,6 @@ e581b9e3,dist
 e58223fd,update_model_attachment
 e5833a24,locomotionshouldlooponstairs
 e5854e21,follower
-e585ec0d,mp_av_att_t10_vm_p01_dm_sroger25_underbarrel_dm_p01_fl_tr
 e5888505,lerp_amount
 e588f76c,brush_throw
 e58f8609,doempdestroyfx
@@ -35404,7 +35383,6 @@ efd2d8e8,ammo_purchased
 efd6f752,islastknownenemypositionapproachable
 efda5706,displaykillstreakhackedteammessagetoall
 efdc0a35,objectivekillhvttargetnorth
-efdf32c4,mp/loot/br/kingslayer/lootset_superstore.csv
 efdf3bd0,run_volume_vertical
 efe643f7,killer
 efe72173,disablefieldupgrade
@@ -37153,7 +37131,6 @@ fc2f7059,highlight_dial
 fc335e24,zombieshouldmoveawaycondition
 fc347e39,proximityalarmactivationdelay
 fc373473,b_play
-fc38c0d5,vehicle_outline_watcher
 fc39645f,assistspecialist
 fc3aa597,bomberdamagedentsindex
 fc3ac7a2,registeraivsaimeleebehaviorfunctions

@@ -2318,7 +2318,6 @@ fffbd7e,deadshot_code_callback_func
 13193225,setvehicletype
 131ac65f,beepalias
 131b8065,anchortarget
-131c4b50,primarygroup
 131d0575,dogleg_1_intro_trigger
 131d498f,enable_drown
 1320c363,str_tag2
@@ -3233,7 +3232,6 @@ fffbd7e,deadshot_code_callback_func
 1a57d1c4,bb_actorgetenemyyaw
 1a5cfa14,textalpha
 1a5decb1,burn_on_postfx
-1a5f0b42,lootusedignore
 1a5f18dc,remotemissilebda
 1a61261a,on_damage
 1a6b9fc2,createlineconstantly
@@ -3582,7 +3580,6 @@ fffbd7e,deadshot_code_callback_func
 1d072da3,vtol_collapse_done
 1d07a130,apartment_enemies_alerted
 1d07e514,zombie_ability_devgui_think
-1d0b2f13,parentpiece59
 1d10e97f,watchfordeath
 1d13e8a8,gate_move_time
 1d14e58d,cooloff
@@ -4124,7 +4121,6 @@ fffbd7e,deadshot_code_callback_func
 219c140a,script_startingposition
 219e01e7,indoors
 21a1357f,vehicle_transition
-21a66be0,size
 21aa6f0b,getaiattribute
 21aca0f7,get_script_palette
 21ae0b78,w_nesting_dolls
@@ -4746,7 +4742,6 @@ fffbd7e,deadshot_code_callback_func
 26bb755d,companion
 26bbb37a,in_range
 26bbd4a8,time_started
-26be8923,j_mag_pouch1
 26c0cb41,watchcounteruavs
 26c34a2c,zombie_devgui_dog_round_skip
 26cdd294,inflagradius
@@ -5801,7 +5796,6 @@ fffbd7e,deadshot_code_callback_func
 2f4e1ee3,attackerid
 2f50fca7,bb_getlocomotionturnyaw
 2f55cff4,codecallback_finalizeinitialization
-2f5a8a41,_
 2f5e9a73,has_at_least_one_active_enemy_turret
 2f60e92e,boards
 2f621485,disable_pap
@@ -17634,7 +17628,6 @@ fffbd7e,deadshot_code_callback_func
 9137300f,challenge_defenderkillcount
 91390ae7,killstreak_debug_text
 913ae498,wpn_current
-913eee62,subrs
 9140e797,oobdisabled
 9142ee49,getpersstat
 91430aeb,getfirstavailableoffsetindex
@@ -22156,7 +22149,6 @@ b652c437,recentheroabilitykillcount
 b65b1731,staticinfluencerent
 b65bad1f,beast_1p_light
 b65de1bc,idleface
-b65f0270,j_shouldercounterhalftwist_le
 b6696414,keeperCompanionShouldTraverse
 b66ba76d,keeperCompanionMovementService
 b66bcd01,init_xmodel
@@ -23307,7 +23299,6 @@ bfc03292,fxscriptbundle
 bfc16871,subtract
 bfc17530,barrier_move_height
 bfc66181,script_startinghealth
-bfc95095,mp/loot/br/resurgence_bigmap/strongholds/lootset_stronghold_black.csv
 bfc9a666,get_killcam_entity_start_time
 bfcc6cee,get_player_zone
 bfcdcc0d,w_widows_wine_grenade
@@ -24012,7 +24003,6 @@ c5984606,statevalid
 c5a2dc46,yaw_vel
 c5a39495,destroy_object
 c5a4a22e,node1
-c5a625a2,gdt_iff_deactivate
 c5a628f6,offhandspecialbuttonpressed
 c5b0e858,item
 c5b11914,_allow_melee_weapon_switching
@@ -26229,7 +26219,6 @@ d7a4eeba,flaredistancesq
 d7a6c66a,turretstatechange
 d7aaf14a,endselectionongameend
 d7ad0213,teamequip_changed
-d7afb638,oldzone
 d7afd8d7,n_loc_index
 d7b1ef89,uber
 d7b4c86b,death_anim
@@ -30844,7 +30833,6 @@ fd36ec0a,first_bars
 fd376945,register_gadget
 fd3908d3,weaponbasemeleeheld
 fd39f182,onturretdeath
-fd3f1056,ctffriendlyflagreturned
 fd3f3d1a,delayms
 fd3f68e1,hasriotshieldequipped
 fd40f92d,notetrackdropgun
@@ -31114,7 +31102,6 @@ ff3be542,stop_zombie_fall_dust_fx
 ff3cc935,goal_world_offset
 ff40c9eb,refstring
 ff41bafb,attack_spots
-ff45336d,cspf_2_auto9457732959575994888
 ff4c1d2d,strtovec
 ff53366b,sprint_end
 ff53ce8d,heli_default_decel

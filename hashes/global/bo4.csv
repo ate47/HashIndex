@@ -354,7 +354,6 @@ fef09e,specificfromcolor
 23a68a9,targetinsertionsortcompare
 23b99b3,gameend
 23bfe95,antipersonnelguidance
-23d9d40,601
 24157f4,challenge_complete
 2430fe9,minigun_powerup_last_stand
 2460644,zm_arcade_timer
@@ -2084,7 +2083,6 @@ d7330d4,use_button_pressed
 d735092,__k1209
 d741eb2,script_objective
 d7495a7,gameforfeited
-d75099e,fx_done
 d7787e4,setminimap
 d791c45,endrumble
 d79ad81,gunlevel_gunref_col
@@ -2296,7 +2294,6 @@ ea0777e,ammo_given
 ea13f55,strreplace
 ea3f8c4,n_clip_current
 ea49df3,s_radiant
-ea4aeeb,c_t8_mp_spe_engineer_highlander_arms1_viewbody_cst
 ea6ddc2,sndfiresalemusic_start
 ea91f7e,__a454
 ea97738,emp_death_sound_1
@@ -2549,7 +2546,6 @@ ffe2f24,minigame_on
 101c1aec,tracepoint
 101c8ca3,player_vec
 10206310,on_player_enter
-1021406d,raw/german/sound/vox/scripted/zma/vox_plr_0_wpck_favorite_m_1.sn55.xenon.snd
 102188fd,deleteshieldontriggerdeath
 10219964,weapon_change_watcher
 10224bdb,clientfield_version
@@ -4211,7 +4207,6 @@ ffe2f24,minigame_on
 1adba75e,update_weapon
 1addc95c,wpn_buckler_lh
 1ae19d0f,camtime
-1ae4424d,5748
 1ae65bd2,victimvisionpulseoriginarray
 1aeaefe8,lasttraversalblendout
 1aec9a09,on_vehicle_damage
@@ -5311,7 +5306,6 @@ ffe2f24,minigame_on
 21b093ce,pap_rock_step2_cleanup
 21b0ee78,bounty07
 21b0fc34,helmet_hits
-21b6eca3,open_timer
 21b9d36d,insanity_mode_step4_setup
 21ba4493,resumeadvance
 21bb5ece,spawn_swat_team
@@ -5825,7 +5819,6 @@ ffe2f24,minigame_on
 24e42f4f,zombiestumbleactionstart
 24e483eb,portal_map_cul_de_sac_chest
 24e4a2bd,set_dr_filter
-24e5c8be,attachmentisselectable
 24e84cf8,settingscount
 24ea7da5,crawl_through_targets_to_init_flags
 24ec3939,zombie_rise_fx
@@ -7448,7 +7441,6 @@ ffe2f24,minigame_on
 2efe6449,on_zone_capture
 2efff702,__k1176
 2f038fbd,supplypod_placed
-2f04f764,raw/italian/sound/vox/scripted/zmb_tomb/vox_plr_1_exert_death_high_d_0.sn40.xenon.snd
 2f055658,end_pos
 2f058228,zombie_bad_path
 2f068ac4,play_time_ms
@@ -7721,7 +7713,6 @@ ffe2f24,minigame_on
 30ba0d43,newdir
 30bb2074,init_powerups
 30bc0323,getbetterteam
-30bf90f0,raw/sound/amb/chain/sway_loop/amb_lamp_sway_01.ll55.pc.snd
 30c334e9,setup_limited
 30c394e3,endlocationselection
 30c3d4ea,previewmodels
@@ -8988,7 +8979,6 @@ ffe2f24,minigame_on
 388f5025,player_loadout
 3891e803,w_crossbow
 38939323,totalenemies
-3893d13e,raw/russian/sound/vox/scripted/isa/vox_isa_encourage_lost_01.sn65.xenon.snd
 38961d14,end_health
 38993242,shouldmutexmelee
 389c3ffb,damage_taken
@@ -11173,7 +11163,6 @@ ffe2f24,minigame_on
 4645456c,n_threshold
 464ae2a2,treasure_chest_should_move
 464b9245,s_paper
-464c2ccd,tag_strap_br_07
 464c9f53,set_new_base_position
 464d2972,player_xuid
 464d7a6e,getscoreinfolabel
@@ -13230,7 +13219,6 @@ ffe2f24,minigame_on
 5319ac14,spawned_vehicles
 531c3771,n_burst_wait_max
 531cd749,b_once
-531d5f99,stopshellshock
 5321fe41,currentdirection
 532313af,killcamgroundupdist
 53234024,on_ready
@@ -16915,7 +16903,6 @@ ffe2f24,minigame_on
 69d95594,watching_blood_game_ended
 69d9c19c,v_spawn_pos
 69dc3fbd,powered_count
-69dda516,raw/spanish/sound/vox/scripted/hrt/vox_hr0_attack_grenade_000.sn60.xenon.snd
 69ddab33,n_heavy
 69ddf44f,paschal
 69e0d7a1,strategypathingcalculategameobjectpathabilityparam
@@ -18365,7 +18352,6 @@ ffe2f24,minigame_on
 72e5aa5b,killstreakusagekey
 72e616a3,victim_jump_begin
 72e7f9eb,e_collectable
-72e84e64,j_fore_le_01
 72e88afb,set_character_index
 72ed5388,is_attachment_excluded
 72ee4a3b,slots
@@ -25500,7 +25486,6 @@ ffe2f24,minigame_on
 9e6f039a,vehaircraftcollisionenabled
 9e6f97d6,startmission
 9e6ff779,data_2
-9e72f67f,paintjob_mp_paragon_t6_09_large_sticker_mtxitem
 9e752212,singlelockap_guidance
 9e7687f8,spin_dir
 9e78aa71,cinteractobj
@@ -29774,7 +29759,6 @@ b8bc9b5c,arrivalattributescallback
 b8be892e,a_str_vapors
 b8bf4e4f,b_behind
 b8c13375,__new___k1855
-b8c30605,healing_aura_revive_zm
 b8c52342,wait_escort_death
 b8c57a3c,shownenemyequip
 b8c7d886,uninterruptible
@@ -33436,7 +33420,6 @@ cf49d221,migration_writeteamdata
 cf4b710f,update_playing_utc_time
 cf4e3354,player_pick_up
 cf4e7c94,get_current_game_module
-cf4e80a7,sticker_iw9_512
 cf4ea7a8,visionset_slot_cb
 cf50ead0,rumbleradius
 cf519398,zombiemovetoattackspotaction
@@ -33891,7 +33874,6 @@ d2074e30,str_noteworthy
 d20a113c,laser_weapon
 d20b1751,isprivate
 d20b9da8,lockingsound
-d20d9da4,first_floor_lookup_handler
 d20e2430,emodel
 d20e29fb,grapplegunweaponusefail
 d20ea028,overlay_lerp_cb
@@ -34492,7 +34474,6 @@ d5cb8d7e,callbackvehiclespawned
 d5cffb99,missile_sound_play
 d5d08f4a,init_zones
 d5d2992d,zombieclientutils
-d5d36abc,raw/english/sound/vox/scripted/zma/vox_plr_2_brutus_reaction_s_1.sn55.xenon.snd
 d5d5f170,specificweaponkill
 d5d631ad,server_found
 d5d76e63,report_consumable
@@ -35940,7 +35921,6 @@ df07f96c,_laststand
 df09ef00,coveridleterminate
 df0c0837,archetypezombiedogblackboardinit
 df0ce980,n_time_max
-df115fb1,j_sticks_front1_end_le1
 df118123,b_balcony_death
 df146c8e,getvehoccupants
 df1533c0,a_e_zombie_doors
@@ -40624,7 +40604,6 @@ fc2f4afb,n_player_index
 fc335e24,zombieshouldmoveawaycondition
 fc347e39,proximityalarmactivationdelay
 fc373473,b_play
-fc38c0d5,vehicle_outline_watcher
 fc39645f,assistspecialist
 fc3aa597,bomberdamagedentsindex
 fc3ac7a2,registeraivsaimeleebehaviorfunctions

@@ -1,15 +1,3 @@
-180973e,tag_trunk_hint_outside
-119cd9b0,j_head
-21a66be0,size
-2882fa67,tag_accessory_right
-33cc111a,tag_accessory_left
-7f8ff831,tag_door_lf_hint_outside
-a3d5dfb4,tag_door_rr_hint_inside
-ace8af5e,tag_door_lr_hint_inside
-b4ff0a7f,tag_door_rr_hint_outside
-c1ae0a7d,tag_door_lr_hint_outside
-dafe7434,tag_sunroof_hint_outside
-f1b1914b,tag_door_rf_hint_outside
 a7dc3b504546,bcs_scripted_dialogue_start
 aa0fad1e502e,notcurrentteam
 b61e9e2392ed,empdist

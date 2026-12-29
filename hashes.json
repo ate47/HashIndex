@@ -1,0 +1,37 @@
+{
+    "__comment__": "File to describe the hash algorithms for each file",
+    "hashes": {
+        "global": {
+            "bo4": "bo4scr,bo4",
+            "bo6": "bo6",
+            "bo6sp": "bo6sp",
+            "bo7": "bo7",
+            "mw4": "bo7",
+            "mwiii": "iw"
+        },
+        "lua": {
+            "bo4": "bo4",
+            "bo6": "bo6"
+        },
+        "scr": {
+            "bo3": "bo3",
+            "bo4_dev2017": "bo3",
+            "bo4": "bo4scr,bo4",
+            "bo6": "bo6",
+            "bo7": "bo7",
+            "bocw": "bo4scr,bo4",
+            "mwiii": "iw"
+        },
+        "xassets": {
+            "bones": "x32",
+            "strings": "x64,iwres",
+            "xanims": "x64,iwres",
+            "xassets_bo6": "iwres",
+            "ximages_mw5": "iwres",
+            "ximages": "x64,iwres",
+            "xmaterials": "x64,iwres",
+            "xmodels": "x64,iwres",
+            "xsounds": "x64,iwres"
+        }
+    }
+}

@@ -12,7 +12,7 @@ try {
 
     Write-Host "Validate hash index directory"
 
-    acts sort_file hashes --validate
+    acts sort_file hashes --validate -f hashes.json
     if (!$?) {
         Write-Error "Failed to validate hashes"
         exit -1
