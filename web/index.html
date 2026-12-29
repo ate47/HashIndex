@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Replace Call of Duty hashes with their known strings, in your browser." />
+    <meta name="color-scheme" content="light" />
+    <title>Hash Index</title>
+    <link rel="canonical" href="https://hash.atesab.fr/" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">
+        <img src="/favicon.png" alt="" width="36" height="36" />
+        <span>Hash Index</span>
+      </a>
+      <nav>
+        <a href="https://tools.atesab.fr/dev/hash-algorithms">Hash algorithms</a>
+        <a href="https://tools.atesab.fr/formats/">Compression formats</a>
+        <a href="https://github.com/%VITE_REPOSITORY%">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Replace hashes with their strings</h1>
+      <p class="intro">
+        Paste a script or a list of hashes, for example <code>hash_13406e4c9cf</code> or <code>0x4bbc1</code>.
+        Everything is done in your browser, your text isn't sent anywhere. See the
+        <a href="https://tools.atesab.fr/dev/hash-algorithms">explanation of the different hashes</a>.
+      </p>
+
+      <p id="status" role="status">Starting…</p>
+      <progress id="progress" max="1"></progress>
+
+      <div class="editors">
+        <section>
+          <div class="toolbar">
+            <label for="input">Text with hashes</label>
+            <label class="option">
+              <input type="checkbox" id="bare" /> Also replace hexadecimal words without a prefix
+            </label>
+          </div>
+          <textarea id="input" spellcheck="false" autofocus></textarea>
+        </section>
+        <section>
+          <div class="toolbar">
+            <label for="output">Result</label>
+            <button type="button" id="copy">Copy result</button>
+          </div>
+          <textarea id="output" spellcheck="false" readonly></textarea>
+        </section>
+      </div>
+
+      <p id="summary"></p>
+      <table>
+        <tbody id="results"></tbody>
+      </table>
+
+      <section class="downloads">
+        <h2>Download the index</h2>
+        <p>
+          The index files are published on GitHub, for your own tools. See the
+          <a href="https://tools.atesab.fr/formats/">explanation of the compression formats</a>.
+        </p>
+        <ul>
+          <li>
+            <strong>CDB</strong>
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/download/release-cdb/hashes-all.zip">Download all</a>
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/tag/release-cdb">All files</a>
+          </li>
+          <li>
+            <strong>WNI</strong>
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/download/release/hashes-all.zip">Download all</a>
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/tag/release">All files</a>
+          </li>
+          <li>
+            <strong>ACEF</strong>
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/download/release-acef/hashes-all.zip"
+              >Download all</a
+            >
+            <a href="https://github.com/%VITE_REPOSITORY%/releases/tag/release-acef">All files</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://github.com/%VITE_REPOSITORY%">Source code</a>
+      <a href="https://github.com/%VITE_REPOSITORY%/issues">Report an issue</a>
+      <a href="https://www.atesab.fr/en/legal/">Legal notice</a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

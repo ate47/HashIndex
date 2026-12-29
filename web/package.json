@@ -1,0 +1,23 @@
+{
+  "name": "hash-index-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-index": "node scripts/prepare-index.mjs",
+    "dev": "npm run prepare-index && vite",
+    "build": "npm run prepare-index && tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "zstddec": "^0.3.4"
+  }
+}

@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "hashes/**"
+      - "web/**"
       - ".github/workflows/release.yml"
   workflow_dispatch:
 
@@ -28,6 +29,12 @@ jobs:
       - name: Build hashes (CDB)
         shell: pwsh
         run: scripts/compile.ps1 -ext cdb
+      - name: Share the CDB files with the pages job
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: package-cdb
+          path: build/package-cdb/*.cdb
       - name: Upload release (ACEF)
         if: github.ref == 'refs/heads/main'
         uses: ncipollo/release-action@v1
@@ -72,4 +79,54 @@ jobs:
           name: "Hash index (CDB)"
           bodyFile: RELEASE.MD
 
-
+  pages:
+    name: Deploy web app
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # the merge to zstd needs a more recent version than the one of the build job
+      - name: Install atian tools
+        uses: ate47/setup-acts@v1
+        with:
+          version: "3.5.0"
+      - uses: actions/download-artifact@v4
+        with:
+          name: package-cdb
+          path: build/package-cdb
+      - name: Merge hashes (CDBX)
+        shell: pwsh
+        run: acts dzporter_cdb_merge build/package-cdb build/all.cdbx -c zstd_hc -m
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install dependencies
+        working-directory: web
+        run: npm ci
+      - name: Build web app
+        working-directory: web
+        env:
+          VITE_REPOSITORY: ${{ github.repository }}
+        run: npm run build
+      - name: Test web app
+        working-directory: web
+        run: npm test
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
